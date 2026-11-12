@@ -1,0 +1,62 @@
+# Acme Rewards generator config. Every number here is invented.
+# Same seed + same config = byte-identical output.
+
+seed: 20261113
+
+history:
+  start: 2026-04-27
+  end: 2026-11-01          # 26 weeks
+
+scale:
+  customers: 12000         # drop to 5000 if Metabase / Power BI feel slow
+  partners: 14
+  campaigns: 18
+
+currency: USD              # one fictional unit, no FX
+
+# Latent segments (not exported). Orders per month, order-size multiplier.
+segments:
+  high_value: {share: 0.08, orders_per_month: 3.2, order_multiplier: 1.6}
+  regular:    {share: 0.32, orders_per_month: 1.4, order_multiplier: 1.0}
+  casual:     {share: 0.40, orders_per_month: 0.5, order_multiplier: 0.8}
+  fading:     {share: 0.20, orders_per_month: 0.5, order_multiplier: 0.7, decay: true}
+
+funnel:
+  profile_completed: 0.72
+  first_order_within_14d: 0.48   # of completers; lowest for paid_social
+  repeat_within_30d: 0.41
+
+campaigns:
+  holdout_pct: 0.10              # share of each audience NOT sent, for honest uplift
+  lift_7d:
+    win_back: 0.18
+    promo: 0.08
+    onboarding: 0.05
+    broadcast: 0.0               # one broadcast does nothing, on purpose
+
+points:
+  expiry_months: 12
+
+# Injected defects. See the spec, section 5. Rates are share of the named table.
+defects:
+  D01_duplicate_orders:        {enabled: true, rate: 0.008}
+  D02_orphan_order_items:      {enabled: true, rate: 0.002}
+  D03_guest_orders:            {enabled: true, rate: 0.003}
+  D04_bad_amounts:             {enabled: true, rate: 0.001}
+  D05_ledger_mismatch:         {enabled: true, rate_extra_earn: 0.003, rate_missing_earn: 0.005}
+  D06_duplicate_customers:     {enabled: true, rate: 0.006}
+  D07_timestamp_formats:       {enabled: true, rate: 0.02, tz_shift_hours: 7}
+  D08_late_events:             {enabled: true, rate: 0.015, max_days_late: 3}
+  D09_device_gap:              {enabled: true, days: 2}       # cut first if over time
+  D10_test_accounts:           {enabled: true, rate: 0.005}
+  D11_overdrawn_redemptions:   {enabled: true, rate: 0.002}   # cut first if over time
+  D12_text_amounts:            {enabled: true, partners: 1}   # cut first if over time
+
+output:
+  dir: out
+  formats: [parquet, csv]
+  sample_rows: 200               # small committed sample under out/sample/
+
+privacy:
+  email_domain: example.test     # reserved domain; never a real one
+  denylist_file: ~/Documents/Project/side-hustle/.denylist-private.txt   # outside the repo, never committed

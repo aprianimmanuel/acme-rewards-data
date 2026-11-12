@@ -1,0 +1,12 @@
+[project]
+name = "acme-rewards-data"
+version = "0.0.1"
+description = "Synthetic loyalty-program dataset generator with injected data defects"
+requires-python = ">=3.12"
+dependencies = []   # added on Day 4: numpy, pandas, pyarrow, pyyaml, faker
+
+[dependency-groups]
+dev = []            # added on Day 4: pytest, ruff
+
+[tool.ruff]
+line-length = 100
