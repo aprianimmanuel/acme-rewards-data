@@ -19,8 +19,13 @@ check:
 # First pass of the NDA check. The denylist lives outside the repo.
 scan:
 	@test -f "$(DENYLIST)" || { echo "Denylist not found: $(DENYLIST)"; exit 2; }
-	@if grep -rniIF -f "$(DENYLIST)" --exclude-dir=.git --exclude-dir=.venv . ; then \
-	  echo "SCAN FAILED: denylisted term found"; exit 1; \
+	@tmp=$$(mktemp); trap 'rm -f "$$tmp"' EXIT; \
+	sed -e 's/\r$$//' -e 's/[[:space:]]*$$//' "$(DENYLIST)" | grep -vE '^(#|$$)' > "$$tmp"; \
+	n=$$(wc -l < "$$tmp"); \
+	[ "$$n" -gt 0 ] || { echo "Denylist has no usable terms"; exit 2; }; \
+	echo "scanning with $$n terms (blank lines and # comments ignored)"; \
+	if grep -rilIF -f "$$tmp" --exclude-dir=.git --exclude-dir=.venv . ; then \
+	  echo "SCAN FAILED: denylisted term found in the files listed above"; exit 1; \
 	else echo "scan clean"; fi
 
 qa:
