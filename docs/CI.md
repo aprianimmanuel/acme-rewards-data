@@ -3,7 +3,7 @@
 ## What runs
 
 `.github/workflows/ci.yml` runs on every pull request and on pushes to `main` and `develop`:
-`uv sync --locked`, then `make qa` (ruff check, pytest, generator integrity check) on Python 3.12 and 3.13.
+`uv sync --locked`, then `make qa` (ruff check, pytest, generate the dataset, generator integrity check) on Python 3.12 and 3.13.
 
 Hardening: `permissions: contents: read`, `persist-credentials: false`, concurrency with
 cancel-in-progress, job timeout, no `pull_request_target`, third-party actions pinned to commit SHAs

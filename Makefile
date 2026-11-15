@@ -7,7 +7,7 @@ help:
 	@echo "make gen    generate the dataset into out/"
 	@echo "make check  integrity checks (keys, row counts, defect counts, truth)"
 	@echo "make scan   grep repo and output for denylisted words"
-	@echo "make qa     ruff + pytest + check"
+	@echo "make qa     ruff + pytest + gen + check (self-contained)"
 	@echo "make clean  remove generated output"
 
 gen:
@@ -31,6 +31,7 @@ scan:
 qa:
 	uv run ruff check .
 	uv run pytest -q
+	$(MAKE) gen
 	$(MAKE) check
 
 clean:
