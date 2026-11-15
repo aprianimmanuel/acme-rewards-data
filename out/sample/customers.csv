@@ -1,0 +1,201 @@
+"customer_id","signup_ts","email","full_name","birth_year","city","signup_channel","first_partner_id","consent_marketing","is_test"
+1,"2024-11-03T00:13:32Z","laurafrost1@example.test","Laura Frost",1991,"Kestrel Bay","partner_app",1,true,false
+2,"2024-11-03T00:51:37Z","tamara.castro2@example.test","Tamara Castro",1978,"Lindenfield","partner_app",5,true,false
+3,"2024-11-03T01:31:58Z","dakota.nielsen3@example.test","Dakota Nielsen",1979,"Brightwater","paid_social",,true,false
+4,"2024-11-03T01:33:00Z","anne.branch4@example.test","Anne Branch",2000,"Northvale","referral",,true,false
+5,"2024-11-03T01:35:11Z","kayla.johnston5@example.test","Kayla Johnston",1997,"Port Alder","organic",,true,false
+6,"2024-11-03T04:07:26Z","brittney.cantrell6@example.test","Brittney Cantrell",,"Lindenfield","email",,true,false
+7,"2024-11-03T04:15:56Z","edward_braun7@example.test","Edward Braun",1952,"Ashcombe","paid_social",,true,false
+8,"2024-11-03T04:49:58Z","annette.charles8@example.test","Annette Charles",1990,"Lindenfield","partner_app",14,true,false
+9,"2024-11-03T04:54:07Z","alicia.schaefer9@example.test","Alicia Schaefer",,"Brightwater","organic",13,true,false
+10,"2024-11-03T06:04:10Z","wanda.acosta10@example.test","Wanda Acosta",1953,"Port Alder","referral",,true,false
+11,"2024-11-03T06:15:51Z","brendan_pollard11@example.test","Brendan Pollard",1980,"Port Alder","organic",,true,false
+12,"2024-11-03T07:06:37Z","clarence_ferrell12@example.test","Clarence Ferrell",1951,"Westmere","partner_app",1,true,false
+13,"2024/11/03 14:14:54","tyler_graham13@example.test","Tyler Graham",2001,"Westmere","partner_app",2,true,false
+14,"2024-11-03T07:28:49Z","pamela.maldonado14@example.test","Pamela Maldonado",1975,"Riverton Heights","organic",2,true,false
+15,"2024-11-03T08:00:47Z","adam.delgado15@example.test","Adam Delgado",1969,"Ashcombe","referral",,true,false
+16,"2024-11-03T08:01:55Z","nicolasodonnell16@example.test","Nicolas Odonnell",1979,"Port Alder","email",,true,false
+17,"2024-11-03T08:11:32Z","omar.bowers17@example.test","Omar Bowers",1950,"Port Alder","organic",,true,false
+18,"2024-11-03T10:24:08Z","cheyenne.snyder18@example.test","Cheyenne Snyder",1986,"Lindenfield","organic",,true,false
+19,"2024-11-03T11:33:04Z","lorettahorton19@example.test","Loretta Horton",1965,"Riverton Heights","partner_app",5,true,false
+20,"2024-11-03T11:43:23Z","dankoch20@example.test","Dan Koch",1997,"Westmere","organic",,false,false
+21,"2024-11-03T11:58:30Z","desiree_lutz21@example.test","Desiree Lutz",1991,"Port Alder","organic",,true,false
+22,"2024-11-03T12:29:31Z","kelli.mckinney22@example.test","Kelli Mckinney",1980,"Port Alder","email",,true,false
+23,"2024-11-03T13:18:22Z","cheryl_forbes23@example.test","Cheryl Forbes",,"Kestrel Bay","partner_app",5,true,false
+24,"2024-11-03T14:03:11Z","tim.mullins24@example.test","Tim Mullins",1980,"Lindenfield","email",,true,false
+25,"2024-11-03T14:27:37Z","antonio_huynh25@example.test","Antonio Huynh",1974,"Ashcombe","paid_social",,true,false
+26,"2024-11-03T14:53:13Z","makayla.barron26@example.test","Makayla Barron",1956,"Kestrel Bay","organic",,true,false
+27,"2024-11-03T15:22:03Z","pamela.berg27@example.test","Pamela Berg",1954,"Northvale","organic",5,true,false
+28,"2024-11-03T15:26:04Z","devon.haley28@example.test","Devon Haley",1967,"Westmere","partner_app",1,false,false
+29,"2024-11-03T15:29:35Z","don.kirby29@example.test","Don Kirby",,"Westmere","email",,true,false
+30,"2024-11-03T16:06:15Z","stevelynch30@example.test","Steve Lynch",,"Westmere","paid_social",,true,false
+31,"2024-11-03T17:28:28Z","melanie.james31@example.test","Melanie James",1986,"Northvale","organic",,true,false
+32,"2024-11-03T17:36:31Z","steve.alvarado32@example.test","Steve Alvarado",1991,"Port Alder","organic",,true,false
+33,"2024-11-03T17:47:15Z","jasmine_bender33@example.test","Jasmine Bender",1996,"Brightwater","paid_social",,true,false
+34,"2024-11-03T17:53:17Z","devin.espinoza34@example.test","Devin Espinoza",1995,"Lindenfield","paid_social",,true,false
+35,"2024-11-03T18:13:53Z","oscar.whitehead35@example.test","Oscar Whitehead",1985,"Lindenfield","email",,true,false
+36,"2024-11-03T21:43:59Z","brady.scott36@example.test","Brady Scott",1983,"Westmere","organic",,true,false
+37,"2024-11-03T22:47:49Z","kent.shaffer37@example.test","Kent Shaffer",1998,"Port Alder","organic",,true,false
+38,"2024-11-03T23:45:55Z","parker_molina38@example.test","Parker Molina",1998,"Lindenfield","organic",14,true,false
+39,"2024-11-03T23:47:19Z","ariana.lam39@example.test","Ariana Lam",1960,"Brightwater","email",,true,false
+40,"2024-11-03T23:52:16Z","sheila.lynn40@example.test","Sheila Lynn",1973,"Lindenfield","organic",,true,false
+41,"2024-11-04T00:22:32Z","sandra.lang41@example.test","Sandra Lang",1991,"Port Alder","organic",,true,false
+42,"2024-11-04T01:06:27Z","mercedes.adkins42@example.test","Mercedes Adkins",2006,"Westmere","organic",13,true,false
+43,"2024-11-04T02:48:34Z","geoffrey.serrano43@example.test","Geoffrey Serrano",1985,"Kestrel Bay","partner_app",5,true,false
+44,"2024-11-04T05:13:29Z","cindy_huerta44@example.test","Cindy Huerta",1971,"Brightwater","organic",,true,false
+45,"2024-11-04T05:17:33Z","alicia.hughes45@example.test","Alicia Hughes",,"Port Alder","organic",13,false,false
+46,"2024-11-04T05:39:38Z","ariel.johnson46@example.test","Ariel Johnson",1982,"Kestrel Bay","paid_social",,true,false
+47,"2024-11-04T05:51:41Z","tom.crawford47@example.test","Tom Crawford",1963,"Port Alder","email",,true,false
+48,"2024-11-04T06:18:06Z","brendawatts48@example.test","Brenda Watts",,"Port Alder","partner_app",10,true,false
+49,"2024-11-04T06:42:45Z","alexandrahancock49@example.test","Alexandra Hancock",1981,"Ashcombe","email",,true,false
+50,"2024-11-04T07:37:07Z","gilbert.dougherty50@example.test","Gilbert Dougherty",1983,"Westmere","organic",,true,false
+51,"2024-11-04T07:58:59Z","beverly.harding51@example.test","Beverly Harding",2002,"Brightwater","organic",,true,false
+52,"2024-11-04T08:05:00Z","garrett.coleman52@example.test","Garrett Coleman",1994,"Port Alder","paid_social",,false,false
+53,"2024-11-04T08:12:26Z","kaitlynbarnes53@example.test","Kaitlyn Barnes",1960,"Northvale","organic",,true,false
+54,"2024-11-04T09:33:51Z","pamsavage54@example.test","Pam Savage",,"Ashcombe","referral",,true,false
+55,"2024-11-04T10:30:23Z","erik_maldonado55@example.test","Erik Maldonado",1985,"Westmere","email",,true,false
+56,"2024-11-04T11:05:52Z","glenda.sloan56@example.test","Glenda Sloan",,"Lindenfield","email",,true,false
+57,"2024-11-04T11:07:51Z","ross.ball57@example.test","Ross Ball",1966,"Port Alder","organic",,true,false
+58,"2024-11-04T11:12:32Z","jeffrey_leblanc58@example.test","Jeffrey Leblanc",1955,"Lindenfield","organic",13,true,false
+59,"2024-11-04T11:24:58Z","martha_huerta59@example.test","Martha Huerta",1952,"Kestrel Bay","email",,true,false
+60,"2024-11-04T11:38:19Z","diamond.marshall60@example.test","Diamond Marshall",,"Northvale","referral",,true,false
+61,"2024-11-04T11:55:41Z","beverly.lopez61@example.test","Beverly Lopez",1995,"Ashcombe","email",,true,false
+62,"2024-11-04T12:47:14Z","duane.estes62@example.test","Duane Estes",1982,"Lindenfield","organic",,true,false
+63,"2024-11-04T12:48:38Z","kimberlyfigueroa63@example.test","Kimberly Figueroa",1996,"Port Alder","referral",,true,false
+64,"2024-11-04T13:07:30Z","sethmcfarland64@example.test","Seth Mcfarland",2004,"Lindenfield","organic",1,true,false
+65,"2024-11-04T13:53:36Z","carl.warren65@example.test","Carl Warren",1995,"Kestrel Bay","referral",,true,false
+66,"2024-11-04T14:43:34Z","francis.ortega66@example.test","Francis Ortega",1985,"Westmere","paid_social",,true,false
+67,"2024-11-04T16:15:03Z","hunter.bates67@example.test","Hunter Bates",1989,"Westmere","organic",,true,false
+68,"2024-11-04T16:21:51Z","kyle_mullins68@example.test","Kyle Mullins",,"Ashcombe","paid_social",,true,false
+69,"2024-11-04T17:07:12Z","norma.arroyo69@example.test","Norma Arroyo",1955,"Port Alder","organic",5,false,false
+70,"2024-11-04T18:36:10Z","brooke.wiley70@example.test","Brooke Wiley",1963,"Northvale","paid_social",,false,false
+71,"2024-11-04T20:11:44Z","bradley.mcdaniel71@example.test","Bradley Mcdaniel",1954,"Port Alder","email",,true,false
+72,"2024-11-04T21:24:55Z","hector_strong72@example.test","Hector Strong",2003,"Lindenfield","referral",,false,false
+73,"2024-11-04T22:45:15Z","monique.greer73@example.test","Monique Greer",1961,"Port Alder","partner_app",13,true,false
+74,"2024-11-05T02:06:19Z","nichole_thomas74@example.test","Nichole Thomas",1951,"Northvale","paid_social",,true,false
+75,"2024-11-05T02:14:51Z","raven.kim75@example.test","Raven Kim",1970,"Port Alder","email",,true,false
+76,"2024-11-05T02:41:32Z","oscarabbott76@example.test","Oscar Abbott",1996,"Kestrel Bay","paid_social",,true,false
+77,"2024-11-05T02:42:41Z","phyllis.schwartz77@example.test","Phyllis Schwartz",1986,"Kestrel Bay","partner_app",14,true,false
+78,"2024-11-05T03:06:47Z","caitlyn_zhang78@example.test","Caitlyn Zhang",1984,"Port Alder","organic",,true,false
+79,"2024-11-05T03:32:27Z","charles.drake79@example.test","Charles Drake",1960,"Port Alder","paid_social",,false,false
+80,"2024-11-05T04:47:30Z","marc_fuller80@example.test","Marc Fuller",1993,"Kestrel Bay","referral",,true,false
+81,"2024-11-05T05:05:15Z","yvonne.bauer81@example.test","Yvonne Bauer",,"Kestrel Bay","referral",,true,false
+82,"2024-11-05T06:10:18Z","shelbygoodman82@example.test","Shelby Goodman",1988,"Port Alder","paid_social",,true,false
+83,"2024-11-05T06:18:55Z","carly_cantu83@example.test","Carly Cantu",2006,"Lindenfield","referral",,true,false
+84,"2024-11-05T07:07:31Z","drew_newton84@example.test","Drew Newton",1972,"Westmere","referral",,true,false
+85,"2024-11-05T07:40:58Z","devonwilliams85@example.test","Devon Williams",,"Kestrel Bay","partner_app",5,true,false
+86,"2024-11-05T08:20:33Z","caleb.green86@example.test","Caleb Green",1958,"Port Alder","organic",,true,false
+87,"2024-11-05T09:18:59Z","dawn.huerta87@example.test","Dawn Huerta",1979,"Port Alder","organic",,true,false
+88,"2024-11-05T10:16:04Z","kaylabrandt88@example.test","Kayla Brandt",1981,"Ashcombe","partner_app",1,true,false
+89,"2024-11-05T10:43:31Z","eileenblack89@example.test","Eileen Black",2005,"Port Alder","email",,true,false
+90,"2024-11-05T11:10:04Z","tami.rich90@example.test","Tami Rich",,"Riverton Heights","referral",,true,false
+91,"2024-11-05T11:49:57Z","tasha_fowler91@example.test","Tasha Fowler",1974,"Northvale","referral",,true,false
+92,"2024-11-05T12:09:37Z","nicholas.odonnell92@example.test","Nicholas Odonnell",1951,"Port Alder","referral",,true,false
+93,"2024-11-05T15:26:26Z","albertdeleon93@example.test","Albert Deleon",1954,"Lindenfield","referral",,true,false
+94,"2024-11-05T15:39:20Z","lee.conner94@example.test","Lee Conner",,"Kestrel Bay","partner_app",10,true,false
+95,"2024-11-05T15:55:25Z","dianawhitehead95@example.test","Diana Whitehead",2005,"Brightwater","partner_app",5,true,false
+96,"2024-11-05T15:59:39Z","karlchen96@example.test","Karl Chen",1979,"Northvale","referral",,true,false
+97,"2024-11-05T16:02:52Z","ariana_walters97@example.test","Ariana Walters",1978,"Northvale","referral",,true,false
+98,"2024-11-05T17:08:17Z","abigailbanks98@example.test","Abigail Banks",1961,"Ashcombe","paid_social",,false,false
+99,"2024-11-05T17:23:10Z","jeff.newman99@example.test","Jeff Newman",,"Ashcombe","organic",2,true,false
+100,"2024-11-05T17:26:06Z","trevor.kelley100@example.test","Trevor Kelley",1956,"Brightwater","organic",,true,false
+101,"2024-11-05T18:50:03Z","breanna.travis101@example.test","Breanna Travis",1987,"Lindenfield","partner_app",1,true,false
+102,"2024-11-05T19:21:47Z","edgargutierrez102@example.test","Edgar Gutierrez",1993,"Kestrel Bay","organic",11,true,false
+103,"2024-11-05T19:43:37Z","alexis.pineda103@example.test","Alexis Pineda",2006,"Brightwater","organic",,true,false
+104,"2024-11-05T19:56:01Z","howard_oneal104@example.test","Howard Oneal",1986,"Lindenfield","paid_social",,true,false
+105,"2024-11-05T20:26:32Z","louis_saunders105@example.test","Louis Saunders",1962,"Kestrel Bay","email",,true,false
+106,"2024-11-05T20:42:37Z","stephen.foster106@example.test","Stephen Foster",1956,"Ashcombe","organic",,true,false
+107,"2024-11-06T00:35:31Z","gordon_randall107@example.test","Gordon Randall",1969,"Westmere","organic",5,true,false
+108,"2024-11-06T00:50:04Z","johnathan.lane108@example.test","Johnathan Lane",,"Brightwater","organic",13,true,false
+109,"2024-11-06T01:18:11Z","lawrence.barry109@example.test","Lawrence Barry",1995,"Riverton Heights","referral",,true,false
+110,"2024-11-06T01:42:26Z","michaelamoon110@example.test","Michaela Moon",2002,"Kestrel Bay","paid_social",,true,false
+111,"2024-11-06T01:44:13Z","lorisantana111@example.test","Lori Santana",2002,"Kestrel Bay","partner_app",11,true,false
+112,"2024-11-06T01:53:05Z","tara_chen112@example.test","Tara Chen",1969,"Ashcombe","paid_social",,true,false
+113,"2024-11-06T02:10:10Z","brady.cameron113@example.test","Brady Cameron",1971,"Ashcombe","partner_app",1,true,false
+114,"2024-11-06T02:14:35Z","teresa.fletcher114@example.test","Teresa Fletcher",1965,"Ashcombe","referral",,true,false
+115,"2024-11-06T02:21:01Z","cassie.norman115@example.test","Cassie Norman",1965,"Ashcombe","referral",,true,false
+116,"2024-11-06T03:07:25Z","fernando_torres116@example.test","Fernando Torres",1950,"Ashcombe","email",,true,false
+117,"2024-11-06T03:28:31Z","carla.irwin117@example.test","Carla Irwin",1991,"Brightwater","paid_social",,true,false
+118,"2024-11-06T03:28:32Z","tamara_booth118@example.test","Tamara Booth",1969,"Kestrel Bay","paid_social",,true,false
+119,"2024-11-06T04:07:39Z","mindy.garza119@example.test","Mindy Garza",1955,"Port Alder","paid_social",,true,false
+120,"2024-11-06T04:49:32Z","judyvance120@example.test","Judy Vance",2002,"Port Alder","partner_app",13,true,false
+121,"2024-11-06T05:28:17Z","claire_romero121@example.test","Claire Romero",1954,"Kestrel Bay","organic",,true,false
+122,"2024-11-06T05:42:25Z","lacey_fisher122@example.test","Lacey Fisher",1969,"Riverton Heights","paid_social",,true,false
+123,"2024-11-06T06:22:04Z","raymond.zavala123@example.test","Raymond Zavala",1966,"Port Alder","organic",,true,false
+124,"2024-11-06T06:27:43Z","chelsea_hopkins124@example.test","Chelsea Hopkins",,"Northvale","organic",,true,false
+125,"2024-11-06T06:41:17Z","jackson_burke125@example.test","Jackson Burke",,"Kestrel Bay","organic",,true,false
+126,"2024-11-06T07:13:30Z","carmen.wheeler126@example.test","Carmen Wheeler",1984,"Lindenfield","partner_app",13,true,false
+127,"2024-11-06T07:33:32Z","johnnylong127@example.test","Johnny Long",1973,"Westmere","paid_social",,false,false
+128,"2024-11-06T08:00:32Z","jack.james128@example.test","Jack James",1981,"Ashcombe","referral",,true,false
+129,"2024-11-06T08:09:18Z","gavin.harrison129@example.test","Gavin Harrison",2002,"Brightwater","email",,true,false
+130,"2024-11-06T08:09:20Z","olivia.curtis130@example.test","Olivia Curtis",1967,"Kestrel Bay","email",,true,false
+131,"2024-11-06T09:17:48Z","rickey.morris131@example.test","Rickey Morris",1973,"Northvale","email",,true,false
+132,"2024-11-06T09:23:22Z","joypaul132@example.test","Joy Paul",1969,"Port Alder","referral",,true,false
+133,"2024-11-06T09:28:39Z","haleymayo133@example.test","Haley Mayo",1986,"Port Alder","email",,false,false
+134,"2024-11-06T10:22:18Z","jody.zhang134@example.test","Jody Zhang",1977,"Port Alder","paid_social",,true,false
+135,"2024-11-06T10:42:42Z","alexander.horne135@example.test","Alexander Horne",1965,"Port Alder","partner_app",13,true,false
+136,"2024-11-06T10:58:36Z","robinsutton136@example.test","Robin Sutton",1953,"Brightwater","paid_social",,true,false
+137,"2024-11-06T11:23:40Z","felicia.neal137@example.test","Felicia Neal",1953,"Brightwater","email",,true,false
+138,"2024-11-06T13:03:19Z","gwendolynwhitney138@example.test","Gwendolyn Whitney",2006,"Port Alder","paid_social",,true,false
+139,"2024-11-06T13:25:32Z","jo.mclaughlin139@example.test","Jo Mclaughlin",,"Port Alder","organic",,true,false
+140,"2024-11-06T13:38:06Z","daryl.petty140@example.test","Daryl Petty",1980,"Northvale","paid_social",,true,false
+141,"2024-11-06T13:59:16Z","candace.english141@example.test","Candace English",1992,"Riverton Heights","email",,true,false
+142,"2024-11-06T14:00:16Z","james_stuart142@example.test","James Stuart",1978,"Northvale","organic",,true,false
+143,"2024-11-06T14:34:09Z","steven.williams143@example.test","Steven Williams",1971,"Ashcombe","organic",13,true,false
+144,"2024-11-06T14:35:49Z","jackie.williamson144@example.test","Jackie Williamson",1983,"Riverton Heights","organic",13,true,false
+145,"2024-11-06T14:43:27Z","darin.kent145@example.test","Darin Kent",1985,"Port Alder","referral",,true,false
+146,"2024-11-06T15:01:06Z","edwin.torres146@example.test","Edwin Torres",,"Westmere","paid_social",,true,false
+147,"2024-11-06T16:23:19Z","deangalvan147@example.test","Dean Galvan",1950,"Port Alder","referral",,true,false
+148,"2024-11-06T16:26:18Z","sherrivaughan148@example.test","Sherri Vaughan",1987,"Brightwater","referral",,true,false
+149,"2024-11-06T16:56:51Z","tasha_juarez149@example.test","Tasha Juarez",2001,"Kestrel Bay","paid_social",,true,false
+150,"2024-11-06T18:01:01Z","sheila.barton150@example.test","Sheila Barton",1957,"Ashcombe","paid_social",,true,false
+151,"2024-11-06T18:02:35Z","monica.sullivan151@example.test","Monica Sullivan",2002,"Brightwater","organic",5,true,false
+152,"2024-11-06T18:44:43Z","mercedes.reed152@example.test","Mercedes Reed",1954,"Lindenfield","referral",,true,false
+153,"2024-11-06T19:19:20Z","makayla.mcbride153@example.test","Makayla Mcbride",1976,"Westmere","partner_app",2,true,false
+154,"2024-11-06T19:23:59Z","molly.jones154@example.test","Molly Jones",1962,"Brightwater","organic",,true,false
+155,"2024-11-06T19:45:06Z","daisy.erickson155@example.test","Daisy Erickson",2002,"Lindenfield","email",,true,false
+156,"2024-11-06T19:52:47Z","carol.cisneros156@example.test","Carol Cisneros",1955,"Ashcombe","email",,true,false
+157,"2024-11-06T20:00:36Z","katelyn.rhodes157@example.test","Katelyn Rhodes",1981,"Lindenfield","partner_app",14,true,false
+158,"2024-11-06T20:04:46Z","robert.rowe158@example.test","Robert Rowe",,"Brightwater","paid_social",,true,false
+159,"2024-11-06T20:12:48Z","autumncummings159@example.test","Autumn Cummings",,"Port Alder","partner_app",2,true,false
+160,"2024-11-06T20:20:20Z","kirk.shields160@example.test","Kirk Shields",1997,"Kestrel Bay","paid_social",,true,false
+161,"2024-11-06T20:28:53Z","madison.spears161@example.test","Madison Spears",1951,"Kestrel Bay","organic",,true,false
+162,"2024-11-06T22:31:46Z","alexandria.pacheco162@example.test","Alexandria Pacheco",2003,"Westmere","paid_social",,true,false
+163,"2024-11-06T23:53:58Z","summerescobar163@example.test","Summer Escobar",2004,"Brightwater","referral",,true,false
+164,"2024-11-07T00:29:32Z","jimbolton164@example.test","Jim Bolton",1982,"Lindenfield","partner_app",1,true,false
+165,"2024-11-07T01:11:34Z","alisha.hampton165@example.test","Alisha Hampton",1963,"Brightwater","referral",,true,false
+166,"2024-11-07T01:45:51Z","miguel.cantu166@example.test","Miguel Cantu",1992,"Ashcombe","email",,true,false
+167,"2024-11-07T02:33:43Z","nina.stewart167@example.test","Nina Stewart",1992,"Northvale","partner_app",1,true,false
+168,"2024-11-07T02:48:04Z","sophiaschaefer168@example.test","Sophia Schaefer",,"Lindenfield","organic",,true,false
+169,"2024-11-07T02:55:38Z","debra.braun169@example.test","Debra Braun",,"Westmere","email",,true,false
+170,"2024-11-07T04:43:49Z","ashlee_macias170@example.test","Ashlee Macias",,"Port Alder","organic",,true,false
+171,"2024-11-07T06:29:51Z","tanner.medina171@example.test","Tanner Medina",1969,"Port Alder","organic",,true,false
+172,"2024-11-07T06:43:41Z","jimmy.russo172@example.test","Jimmy Russo",1998,"Kestrel Bay","referral",,true,false
+173,"2024-11-07T07:53:06Z","amanda_grant173@example.test","Amanda Grant",1981,"Lindenfield","organic",,true,false
+174,"2024-11-07T07:54:48Z","sarah.harrison174@example.test","Sarah Harrison",1974,"Riverton Heights","partner_app",5,true,false
+175,"2024-11-07T08:13:38Z","michaelatkins175@example.test","Michael Atkins",,"Riverton Heights","paid_social",,false,false
+176,"2024-11-07T08:51:45Z","krystal.ho176@example.test","Krystal Ho",1950,"Lindenfield","email",,true,false
+177,"2024-11-07T09:26:58Z","nichole.kelly177@example.test","Nichole Kelly",1956,"Westmere","paid_social",,true,false
+178,"2024-11-07T09:57:16Z","logan.arroyo178@example.test","Logan Arroyo",1982,"Lindenfield","paid_social",,true,false
+179,"2024-11-07T10:23:04Z","sierra.fletcher179@example.test","Sierra Fletcher",,"Northvale","email",,true,false
+180,"2024-11-07T10:31:16Z","ariana.kemp180@example.test","Ariana Kemp",1963,"Port Alder","paid_social",,true,false
+181,"2024-11-07T10:35:10Z","wanda.vargas181@example.test","Wanda Vargas",1999,"Port Alder","organic",,true,false
+182,"2024-11-07T11:05:47Z","grant_copeland182@example.test","Grant Copeland",1965,"Westmere","referral",,true,false
+183,"2024-11-07T11:59:18Z","clairejoyce183@example.test","Claire Joyce",1994,"Lindenfield","organic",,true,false
+184,"2024-11-07T12:15:13Z","sylvianicholson184@example.test","Sylvia Nicholson",1973,"Riverton Heights","organic",,true,false
+185,"2024-11-07T12:18:03Z","clinton_salinas185@example.test","Clinton Salinas",1979,"Port Alder","organic",,true,false
+186,"2024-11-07T12:24:31Z","marcia_meza186@example.test","Marcia Meza",1954,"Riverton Heights","organic",13,true,false
+187,"2024-11-07T13:28:22Z","mandy.clark187@example.test","Mandy Clark",1973,"Northvale","referral",,true,false
+188,"2024-11-07T14:04:06Z","bettyfinley188@example.test","Betty Finley",1978,"Lindenfield","paid_social",,true,false
+189,"2024-11-07T14:36:38Z","kimrodriguez189@example.test","Kim Rodriguez",1971,"Westmere","email",,true,false
+190,"2024-11-07T15:24:18Z","miguel_rasmussen190@example.test","Miguel Rasmussen",2003,"Brightwater","paid_social",,true,false
+191,"2024-11-07T15:55:21Z","jaime_mendez191@example.test","Jaime Mendez",2007,"Ashcombe","partner_app",11,true,false
+192,"2024-11-07T16:14:36Z","david.paul192@example.test","David Paul",,"Lindenfield","organic",,true,false
+193,"2024-11-07T16:33:31Z","janice.barton193@example.test","Janice Barton",1964,"Port Alder","organic",,true,false
+194,"2024-11-07T17:20:10Z","samuellozano194@example.test","Samuel Lozano",1979,"Lindenfield","organic",,true,false
+195,"2024-11-07T18:11:44Z","sonia.lynch195@example.test","Sonia Lynch",1972,"Lindenfield","partner_app",13,true,false
+196,"2024-11-07T19:43:16Z","cristina.coleman196@example.test","Cristina Coleman",1989,"Port Alder","paid_social",,true,false
+197,"2024-11-07T20:12:14Z","cheyenne.mcdowell197@example.test","Cheyenne Mcdowell",2004,"Northvale","organic",,true,false
+198,"2024-11-07T20:47:30Z","devin.garcia198@example.test","Devin Garcia",1985,"Northvale","paid_social",,true,false
+199,"2024-11-07T21:00:59Z","jaycole199@example.test","Jay Cole",1961,"Port Alder","partner_app",1,true,false
+200,"2024-11-07T21:24:02Z","maxwellcohen200@example.test","Maxwell Cohen",1997,"Port Alder","email",,true,false

@@ -1,0 +1,15 @@
+"reward_id","reward_name","points_cost","partner_id","is_active"
+1,"Free Pastry",300,1,true
+2,"Free Coffee",450,1,true
+3,"5 USD Voucher",500,,true
+4,"Grocery Basket Discount",800,5,true
+5,"10 USD Voucher",1000,,true
+6,"Free Delivery Month",1200,5,true
+7,"Pharmacy Care Pack",1500,13,true
+8,"20 USD Voucher",2000,,true
+9,"Tote Bag",2200,8,true
+10,"Fashion Voucher",3000,8,true
+11,"Earbuds Discount",4000,11,true
+12,"50 USD Voucher",5000,,true
+13,"Summer Drink Pass",900,1,false
+14,"Charity Donation 5 USD",500,,true

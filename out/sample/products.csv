@@ -1,0 +1,201 @@
+"product_id","partner_id","product_name","category","list_price","unit_cost"
+1,1,"Flat White","drinks",5.38,1.89
+2,1,"Oat Latte","drinks",10.34,3.88
+3,1,"Cold Brew","drinks",5.06,3.29
+4,1,"Chai Latte","drinks",5.86,2.87
+5,1,"Mocha","drinks",5.08,2.75
+6,1,"Matcha Latte","drinks",6.05,3.24
+7,1,"Croissant","bakery",11.9,6.42
+8,1,"Banana Bread","bakery",9.79,4.98
+9,1,"Cinnamon Roll","bakery",4.56,2.75
+10,1,"Toasted Sandwich","food",2.53,1.13
+11,1,"Granola Cup","food",3.83,2.35
+12,1,"Iced Tea","drinks",4.67,1.7
+13,1,"Flat White Large","drinks",4.27,2.35
+14,1,"Oat Latte Large","drinks",5.06,3.04
+15,1,"Cold Brew Large","drinks",5.06,2.15
+16,1,"Chai Latte Large","drinks",2.93,1.04
+17,1,"Mocha Large","drinks",5.59,3.03
+18,1,"Matcha Latte Large","drinks",6.13,2.69
+19,2,"Flat White","drinks",5.32,2.45
+20,2,"Oat Latte","drinks",3.75,2.05
+21,2,"Cold Brew","drinks",5.2,3.13
+22,2,"Chai Latte","drinks",4.85,2.44
+23,2,"Mocha","drinks",4.38,2.17
+24,2,"Matcha Latte","drinks",6.05,3.84
+25,2,"Croissant","bakery",6.82,2.61
+26,2,"Banana Bread","bakery",8.38,4.65
+27,2,"Cinnamon Roll","bakery",6.83,3.98
+28,2,"Toasted Sandwich","food",5.65,2.47
+29,2,"Granola Cup","food",4.58,1.6
+30,2,"Iced Tea","drinks",3.75,2.5
+31,2,"Flat White Large","drinks",4.83,3.2
+32,2,"Oat Latte Large","drinks",3.33,1.78
+33,2,"Cold Brew Large","drinks",5.92,3.1
+34,2,"Chai Latte Large","drinks",3.55,1.72
+35,2,"Mocha Large","drinks",6.75,3.94
+36,2,"Matcha Latte Large","drinks",5.69,2.06
+37,3,"Flat White","drinks",7.12,3.38
+38,3,"Oat Latte","drinks",6.96,4.55
+39,3,"Cold Brew","drinks",4.45,2.74
+40,3,"Chai Latte","drinks",4.37,2.96
+41,3,"Mocha","drinks",2.57,1.22
+42,3,"Matcha Latte","drinks",2.34,1.54
+43,3,"Croissant","bakery",5.66,2.96
+44,3,"Banana Bread","bakery",8.9,6.18
+45,3,"Cinnamon Roll","bakery",8.78,4.1
+46,3,"Toasted Sandwich","food",7.28,2.83
+47,3,"Granola Cup","food",4.46,2.33
+48,3,"Iced Tea","drinks",7.47,4.64
+49,3,"Flat White Large","drinks",3.81,2.07
+50,3,"Oat Latte Large","drinks",10.22,5.28
+51,3,"Cold Brew Large","drinks",3.36,2.19
+52,3,"Chai Latte Large","drinks",4.19,2.2
+53,3,"Mocha Large","drinks",4.85,3.1
+54,3,"Matcha Latte Large","drinks",5.49,3.37
+55,4,"Flat White","drinks",4.61,2.59
+56,4,"Oat Latte","drinks",5.74,2.21
+57,4,"Cold Brew","drinks",4.38,1.9
+58,4,"Chai Latte","drinks",2.53,1.6
+59,4,"Mocha","drinks",5.65,2.79
+60,4,"Matcha Latte","drinks",3.34,1.78
+61,4,"Croissant","bakery",5.92,3.09
+62,4,"Banana Bread","bakery",3.32,1.4
+63,4,"Cinnamon Roll","bakery",3.78,1.4
+64,4,"Toasted Sandwich","food",7.12,3.77
+65,4,"Granola Cup","food",4.03,1.79
+66,4,"Iced Tea","drinks",5.79,3.31
+67,4,"Flat White Large","drinks",5.69,3.63
+68,4,"Oat Latte Large","drinks",8.92,6.1
+69,4,"Cold Brew Large","drinks",6.4,3.52
+70,4,"Chai Latte Large","drinks",8.19,5.7
+71,4,"Mocha Large","drinks",7.02,4.03
+72,4,"Matcha Latte Large","drinks",5.73,2.96
+73,5,"Sourdough Loaf","bakery",25.02,16.86
+74,5,"Free Range Eggs","dairy",4.17,2.81
+75,5,"Oat Milk","dairy",13.08,6.28
+76,5,"Greek Yoghurt","dairy",1.85,0.94
+77,5,"Apples","produce",11.14,3.97
+78,5,"Spinach","produce",4.15,2.74
+79,5,"Basmati Rice","pantry",6.09,3.12
+80,5,"Pasta","pantry",7.46,3.52
+81,5,"Olive Oil","pantry",7.12,4.82
+82,5,"Ground Coffee","pantry",15.01,6.73
+83,5,"Chicken Thighs","meat",3.71,2.07
+84,5,"Dish Soap","household",2.39,1.27
+85,5,"Sourdough Loaf Large","bakery",4.19,1.66
+86,5,"Free Range Eggs Large","dairy",2.27,1.55
+87,5,"Oat Milk Large","dairy",14.4,9.26
+88,5,"Greek Yoghurt Large","dairy",3.64,1.6
+89,5,"Apples Large","produce",3.74,2.25
+90,5,"Spinach Large","produce",7.21,3.6
+91,5,"Basmati Rice Large","pantry",11.92,7.64
+92,5,"Pasta Large","pantry",11.19,5.16
+93,5,"Olive Oil Large","pantry",5.12,3.25
+94,5,"Ground Coffee Large","pantry",8.49,2.99
+95,5,"Chicken Thighs Large","meat",3.42,1.26
+96,5,"Dish Soap Large","household",7.94,3.38
+97,5,"Sourdough Loaf Small","bakery",10.72,5.22
+98,5,"Free Range Eggs Small","dairy",7.74,3.29
+99,5,"Oat Milk Small","dairy",7.41,4.76
+100,5,"Greek Yoghurt Small","dairy",16.98,10.82
+101,5,"Apples Small","produce",17.25,6.48
+102,5,"Spinach Small","produce",10.57,6.3
+103,5,"Basmati Rice Small","pantry",2.72,1.26
+104,5,"Pasta Small","pantry",10.28,6.64
+105,5,"Olive Oil Small","pantry",10.56,4.52
+106,5,"Ground Coffee Small","pantry",8.64,3.42
+107,5,"Chicken Thighs Small","meat",3.54,1.44
+108,5,"Dish Soap Small","household",11.56,7.53
+109,5,"Sourdough Loaf Pack","bakery",7.28,2.89
+110,5,"Free Range Eggs Pack","dairy",14.42,7.61
+111,5,"Oat Milk Pack","dairy",9.79,5.97
+112,5,"Greek Yoghurt Pack","dairy",10.22,5.39
+113,6,"Sourdough Loaf","bakery",5.87,2.92
+114,6,"Free Range Eggs","dairy",3.52,1.7
+115,6,"Oat Milk","dairy",7.84,3.94
+116,6,"Greek Yoghurt","dairy",3.57,2.04
+117,6,"Apples","produce",3.98,1.4
+118,6,"Spinach","produce",3.08,1.76
+119,6,"Basmati Rice","pantry",4.93,1.78
+120,6,"Pasta","pantry",6,3.43
+121,6,"Olive Oil","pantry",2.43,1.41
+122,6,"Ground Coffee","pantry",5.17,2.03
+123,6,"Chicken Thighs","meat",2.14,0.98
+124,6,"Dish Soap","household",3.32,1.43
+125,6,"Sourdough Loaf Large","bakery",8.42,3
+126,6,"Free Range Eggs Large","dairy",16.96,10.33
+127,6,"Oat Milk Large","dairy",4.77,2.49
+128,6,"Greek Yoghurt Large","dairy",11.4,5.05
+129,6,"Apples Large","produce",3.37,1.92
+130,6,"Spinach Large","produce",7.11,3.73
+131,6,"Basmati Rice Large","pantry",6.44,3.74
+132,6,"Pasta Large","pantry",5.88,3.43
+133,6,"Olive Oil Large","pantry",6.24,3.53
+134,6,"Ground Coffee Large","pantry",3.13,1.99
+135,6,"Chicken Thighs Large","meat",5.46,2.93
+136,6,"Dish Soap Large","household",4.86,1.79
+137,6,"Sourdough Loaf Small","bakery",4.32,2.82
+138,6,"Free Range Eggs Small","dairy",5.77,3.78
+139,6,"Oat Milk Small","dairy",4.74,1.99
+140,6,"Greek Yoghurt Small","dairy",5.37,3.74
+141,6,"Apples Small","produce",7.53,4.88
+142,6,"Spinach Small","produce",7.98,5.52
+143,6,"Basmati Rice Small","pantry",10.86,4.32
+144,6,"Pasta Small","pantry",2.52,1.32
+145,6,"Olive Oil Small","pantry",8.54,4.18
+146,6,"Ground Coffee Small","pantry",1.75,0.86
+147,6,"Chicken Thighs Small","meat",6.28,3.89
+148,6,"Dish Soap Small","household",10.1,5.1
+149,6,"Sourdough Loaf Pack","bakery",6.69,2.41
+150,6,"Free Range Eggs Pack","dairy",6.43,4.5
+151,6,"Oat Milk Pack","dairy",7.59,4.27
+152,6,"Greek Yoghurt Pack","dairy",14.3,8.15
+153,7,"Sourdough Loaf","bakery",2.77,1.13
+154,7,"Free Range Eggs","dairy",5.24,2.91
+155,7,"Oat Milk","dairy",3.7,1.84
+156,7,"Greek Yoghurt","dairy",4.33,1.84
+157,7,"Apples","produce",8.61,3.29
+158,7,"Spinach","produce",3.2,1.86
+159,7,"Basmati Rice","pantry",10.36,5.35
+160,7,"Pasta","pantry",2.2,1.09
+161,7,"Olive Oil","pantry",7.74,4.82
+162,7,"Ground Coffee","pantry",3.37,2.07
+163,7,"Chicken Thighs","meat",8,4.38
+164,7,"Dish Soap","household",15.6,9.27
+165,7,"Sourdough Loaf Large","bakery",10.29,3.76
+166,7,"Free Range Eggs Large","dairy",13.86,5.31
+167,7,"Oat Milk Large","dairy",3.99,1.78
+168,7,"Greek Yoghurt Large","dairy",23.56,12.54
+169,7,"Apples Large","produce",6.26,4.17
+170,7,"Spinach Large","produce",6.42,2.53
+171,7,"Basmati Rice Large","pantry",23,14.79
+172,7,"Pasta Large","pantry",6.01,2.66
+173,7,"Olive Oil Large","pantry",5.62,3.03
+174,7,"Ground Coffee Large","pantry",9.91,4.54
+175,7,"Chicken Thighs Large","meat",7.09,4.44
+176,7,"Dish Soap Large","household",11.92,6.09
+177,7,"Sourdough Loaf Small","bakery",2.74,1.82
+178,7,"Free Range Eggs Small","dairy",3.24,1.41
+179,7,"Oat Milk Small","dairy",1.35,0.9
+180,7,"Greek Yoghurt Small","dairy",9.93,4.96
+181,7,"Apples Small","produce",16.68,6.55
+182,7,"Spinach Small","produce",4.35,2.09
+183,7,"Basmati Rice Small","pantry",6.65,2.54
+184,7,"Pasta Small","pantry",14.26,9.27
+185,7,"Olive Oil Small","pantry",8.06,3.81
+186,7,"Ground Coffee Small","pantry",3.07,2
+187,7,"Chicken Thighs Small","meat",3.58,1.89
+188,7,"Dish Soap Small","household",4.22,2.25
+189,7,"Sourdough Loaf Pack","bakery",11.58,5.06
+190,7,"Free Range Eggs Pack","dairy",4.85,1.81
+191,7,"Oat Milk Pack","dairy",7.58,5
+192,7,"Greek Yoghurt Pack","dairy",2.96,1.24
+193,8,"Linen Shirt","tops",70.42,37.14
+194,8,"Crew Tee","tops",38.42,14.54
+195,8,"Wool Jumper","knitwear",27.92,12.86
+196,8,"Chinos","bottoms",32.71,14.51
+197,8,"Denim Jacket","outerwear",27.6,13.3
+198,8,"Canvas Tote","accessories",31.96,11.76
+199,8,"Scarf","accessories",15.63,8.24
+200,8,"Trainers","footwear",26.46,11.18
