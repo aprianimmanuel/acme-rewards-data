@@ -1,0 +1,19 @@
+"campaign_id","campaign_name","channel","objective","audience_rule","start_date","end_date","budget_amount"
+1,"Welcome Series 1","email","onboarding","consent_marketing and signed up during the campaign; sent 2 days after sign-up","2026-04-27","2026-06-02",327.14
+2,"Payday Treats","push","promo","consent_marketing and ordered in the last 365 days","2026-05-11","2026-05-17",511.59
+3,"Weekend Double Points","email","promo","consent_marketing and ordered in the last 365 days","2026-05-24","2026-05-30",916.98
+4,"Welcome Series 2","email","onboarding","consent_marketing and signed up during the campaign; sent 2 days after sign-up","2026-06-03","2026-07-10",834.96
+5,"We Miss You","email","win_back","consent_marketing and no order for 30-365 days","2026-06-07","2026-06-13",666.5
+6,"Summer Refresh","push","promo","consent_marketing and ordered in the last 365 days","2026-06-20","2026-06-26",447.21
+7,"Come Back Bonus","sms","win_back","consent_marketing and no order for 30-365 days","2026-07-04","2026-07-10",3824.6
+8,"Welcome Series 3","email","onboarding","consent_marketing and signed up during the campaign; sent 2 days after sign-up","2026-07-11","2026-08-17",281.14
+9,"Back to School Basics","email","promo","consent_marketing and ordered in the last 365 days","2026-07-17","2026-07-23",1026.74
+10,"Your Points Are Waiting","email","win_back","consent_marketing and no order for 30-365 days","2026-07-31","2026-08-06",791.4
+11,"Return Offer","sms","win_back","consent_marketing and no order for 30-365 days","2026-08-14","2026-08-20",3798.9
+12,"Welcome Series 4","email","onboarding","consent_marketing and signed up during the campaign; sent 2 days after sign-up","2026-08-18","2026-09-24",362.42
+13,"Still There","email","win_back","consent_marketing and no order for 30-365 days","2026-08-27","2026-09-02",915.4
+14,"Programme Update","email","broadcast","consent_marketing (all members)","2026-09-10","2026-09-16",906.2
+15,"Autumn Warm-Up","push","promo","consent_marketing and ordered in the last 365 days","2026-09-23","2026-09-29",976.14
+16,"Welcome Series 5","email","onboarding","consent_marketing and signed up during the campaign; sent 2 days after sign-up","2026-09-25","2026-11-01",292.04
+17,"Midweek Boost","email","promo","consent_marketing and ordered in the last 365 days","2026-10-07","2026-10-13",670.46
+18,"Flash Friday","push","promo","consent_marketing and ordered in the last 365 days","2026-10-21","2026-10-27",727.59

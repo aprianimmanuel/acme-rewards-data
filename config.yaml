@@ -5,37 +5,103 @@ seed: 20261113
 
 history:
   start: 2026-04-27
-  end: 2026-11-01          # 26 weeks
+  end: 2026-11-01          # inclusive; 27 Mon-Sun weeks of data
 
 scale:
-  customers: 12000         # drop to 5000 if Metabase / Power BI feel slow
+  customers: 42000         # total accounts before defects; calibrated so section-2 targets hold (README "Scale")
+  existing_share: 0.45     # signed up before history.start (the programme was already running)
+  existing_active_share: 0.35  # of those, still ordering at history.start; the rest are lapsed
   partners: 14
   campaigns: 18
 
+# Section 2 targets, checked by `make check` (within +/-10%). Not inputs: the counts
+# fall out of the behaviour model.
+targets:
+  orders: 90000
+  events: 600000
+  campaign_sends: 250000
+  tolerance: 0.10
+
 currency: USD              # one fictional unit, no FX
 
-# Latent segments (not exported). Orders per month, order-size multiplier.
+# Latent segments (not exported). Orders per month, order-size multiplier, monthly churn
+# hazard, app sessions per week and reward-redemption intents per month while active.
 segments:
-  high_value: {share: 0.08, orders_per_month: 3.2, order_multiplier: 1.6}
-  regular:    {share: 0.32, orders_per_month: 1.4, order_multiplier: 1.0}
-  casual:     {share: 0.40, orders_per_month: 0.5, order_multiplier: 0.8}
-  fading:     {share: 0.20, orders_per_month: 0.5, order_multiplier: 0.7, decay: true}
+  high_value: {share: 0.08, orders_per_month: 3.2, order_multiplier: 1.6, churn_monthly: 0.03, sessions_per_week: 1.8, redeem_intents_per_month: 1.0}
+  regular:    {share: 0.32, orders_per_month: 1.4, order_multiplier: 1.0, churn_monthly: 0.06, sessions_per_week: 1.0, redeem_intents_per_month: 0.6}
+  casual:     {share: 0.40, orders_per_month: 0.5, order_multiplier: 0.8, churn_monthly: 0.10, sessions_per_week: 0.5, redeem_intents_per_month: 0.3}
+  fading:     {share: 0.20, orders_per_month: 0.5, order_multiplier: 0.7, churn_monthly: 0.15, sessions_per_week: 0.4, redeem_intents_per_month: 0.3, decay: true}
+fading_half_life_days: 45      # order rate of the fading segment halves every 45 days
+dormant_rate_factor: 0.08      # churned/lapsed customers still order at 8% of their old rate
+# paid_social sign-ups skew toward low-value segments (plants the at-risk cohort)
+segments_by_channel:
+  paid_social: {high_value: 0.03, regular: 0.17, casual: 0.42, fading: 0.38}
+
+signups:
+  channel_mix: {organic: 0.32, referral: 0.14, paid_social: 0.20, partner_app: 0.20, email: 0.14}
+  weekday_lift: [0.9, 0.9, 0.95, 1.0, 1.05, 1.3, 1.25]     # Mon..Sun (weekend lift)
+  growth_per_week: 0.01        # gentle upward trend in new sign-ups
+  existing_signup_days_before: [90, 540]
+  partner_signup_share_organic: 0.25   # organic sign-ups made at a partner till
+  bumps:                       # campaign-driven sign-up bursts
+    - {start: 2026-06-08, days: 14, extra: 2.0, channel: paid_social}
+    - {start: 2026-09-07, days: 7,  extra: 0.6, channel: referral}
 
 funnel:
   profile_completed: 0.72
   first_order_within_14d: 0.48   # of completers; lowest for paid_social
+  first_order_channel_factor: {organic: 1.0, referral: 1.25, paid_social: 0.55, partner_app: 1.15, email: 1.05}
+  late_first_order: 0.12         # of completers who missed 14 days: first order on day 15-90
   repeat_within_30d: 0.41
+
+orders:
+  weekday_factor: [0.9, 0.9, 0.95, 1.0, 1.15, 1.25, 1.1]   # Mon..Sun
+  payday_factor: 1.25            # days 25-31 and 1-2 of each month
+  status_mix: {completed: 0.94, refunded: 0.03, cancelled: 0.03}
+  payment_mix: {card: 0.48, wallet: 0.30, cash: 0.17, gift_card: 0.05}
+  favourite_partner_share: 0.7   # orders placed at one of the customer's 1-3 favourites
+
+# Partner categories. popularity = share of orders; lines = mean extra lines per order;
+# price = lognormal(mu, sigma) list price; earn = earn_rate_pct range.
+categories:
+  cafe:        {partners: 4, popularity: 0.34, online_share: 0.15, lines: 0.8, price_mu: 1.6, price_sigma: 0.35, earn: [4.0, 6.0], products: 18}
+  grocery:     {partners: 3, popularity: 0.30, online_share: 0.30, lines: 3.0, price_mu: 1.9, price_sigma: 0.6,  earn: [1.0, 2.0], products: 40}
+  fashion:     {partners: 3, popularity: 0.14, online_share: 0.55, lines: 0.6, price_mu: 3.6, price_sigma: 0.5,  earn: [3.0, 5.0], products: 30}
+  electronics: {partners: 2, popularity: 0.07, online_share: 0.65, lines: 0.3, price_mu: 4.7, price_sigma: 1.0,  earn: [1.0, 2.0], products: 25}
+  pharmacy:    {partners: 2, popularity: 0.15, online_share: 0.25, lines: 1.0, price_mu: 2.4, price_sigma: 0.5,  earn: [2.0, 3.0], products: 25}
+partner_lifecycle:
+  late_joiner_joined: 2026-07-01    # one partner joins mid-history
+  leaver_last_day: 2026-09-15       # one partner leaves the programme (is_active = false)
 
 campaigns:
   holdout_pct: 0.10              # share of each audience NOT sent, for honest uplift
-  lift_7d:
-    win_back: 0.18
+  lift_7d:                       # extra 7-day order probability for treated customers
+    win_back: 0.18               # (percentage points, measured against the holdout)
     promo: 0.08
     onboarding: 0.05
     broadcast: 0.0               # one broadcast does nothing, on purpose
+  mix: {onboarding: 5, promo: 7, win_back: 5, broadcast: 1}
+  consent_rate: 0.92             # share of accounts that opt into marketing
+  lapsed_days: 30                # win_back audience: no order for 30-365 days
+  promo_active_days: 365         # promo audience: ordered in the last 365 days
+  onboarding_delay_days: 2       # welcome message goes out 2 days after sign-up
+  delivery: {email: 0.97, push: 0.92, sms: 0.98}
+  open:     {email: 0.32, push: 0.14, sms: 0.60}
+  click:    {email: 0.18, push: 0.35, sms: 0.12}
+  unsubscribe_given_open: 0.012  # email only
 
 points:
   expiry_months: 12
+  point_value: 0.01              # 1 point = 0.01 USD; earn = round(gross * earn_rate_pct)
+  opening_balance_mean: 400      # carried in by pre-existing members (one adjust entry)
+  max_redemption_rounds: 8
+
+events:
+  device_mix: {ios: 0.46, android: 0.40, web: 0.14}
+  other_device_share: 0.05       # sessions on a customer's non-primary device
+  reward_views_per_session: 0.5
+  dormant_session_factor: 0.15
+  online_order_app_open: 0.9     # online orders start with an app_open in the same session
 
 # Injected defects. See the spec, section 5. Rates are share of the named table.
 defects:
@@ -47,10 +113,10 @@ defects:
   D06_duplicate_customers:     {enabled: true, rate: 0.006}
   D07_timestamp_formats:       {enabled: true, rate: 0.02, tz_shift_hours: 7}
   D08_late_events:             {enabled: true, rate: 0.015, max_days_late: 3}
-  D09_device_gap:              {enabled: true, days: 2}       # cut first if over time
+  D09_device_gap:              {enabled: true, days: 2, device: android, start: 2026-08-18}
   D10_test_accounts:           {enabled: true, rate: 0.005}
-  D11_overdrawn_redemptions:   {enabled: true, rate: 0.002}   # cut first if over time
-  D12_text_amounts:            {enabled: true, partners: 1}   # cut first if over time
+  D11_overdrawn_redemptions:   {enabled: true, rate: 0.002}
+  D12_text_amounts:            {enabled: true, partners: 1}
 
 output:
   dir: out

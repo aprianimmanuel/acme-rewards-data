@@ -3,10 +3,26 @@ name = "acme-rewards-data"
 version = "0.0.1"
 description = "Synthetic loyalty-program dataset generator with injected data defects"
 requires-python = ">=3.12"
-dependencies = []   # added on Day 4: numpy, pandas, pyarrow, pyyaml, faker
+dependencies = [
+    "faker>=40.54.0",
+    "numpy>=2.5.4",
+    "pandas>=3.1.1",
+    "pyarrow>=26.0.1",
+    "pyyaml>=6.0.3",
+]
 
 [dependency-groups]
-dev = []            # added on Day 4: pytest, ruff
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.5",
+]
 
 [tool.ruff]
 line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

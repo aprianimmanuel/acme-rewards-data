@@ -1,0 +1,15 @@
+"partner_id","partner_name","category","city","joined_date","earn_rate_pct","is_active"
+1,"Copperkettle Cafe","cafe","Port Alder","2024-01-13",5.5,true
+2,"Little Fern Coffee","cafe","Northvale","2024-04-23",4.9,true
+3,"Morrow and Mug","cafe","Port Alder","2025-11-14",5.6,true
+4,"Quietbean Roasters","cafe","Port Alder","2026-07-01",6,true
+5,"Greenbasket Market","grocery","Lindenfield","2024-01-12",1.6,true
+6,"Harvest Lane Grocer","grocery","Brightwater","2025-02-09",1.9,true
+7,"Pantry Pine","grocery","Westmere","2025-08-27",1.2,true
+8,"Threadwell","fashion","Port Alder","2025-01-18",3.6,true
+9,"Loom and Lark","fashion","Kestrel Bay","2025-05-01",4.8,false
+10,"Northstitch","fashion","Port Alder","2024-04-01",3.4,true
+11,"Voltmere","electronics","Northvale","2024-02-15",1.2,true
+12,"Circuit Sparrow","electronics","Kestrel Bay","2025-09-24",1.5,true
+13,"Mintwell Pharmacy","pharmacy","Port Alder","2023-12-09",2.7,true
+14,"Sagebridge Chemist","pharmacy","Northvale","2024-03-10",2.8,true
