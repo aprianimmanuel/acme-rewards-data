@@ -7,7 +7,7 @@
 
 Hardening: `permissions: contents: read`, `persist-credentials: false`, concurrency with
 cancel-in-progress, job timeout, no `pull_request_target`, third-party actions pinned to commit SHAs
-(update via Dependabot; the version is noted in a comment above each pin).
+(update via Dependabot; the version is a trailing comment on each pin line, which Dependabot keeps current).
 The runner image is pinned to `ubuntu-26.04` instead of `ubuntu-latest`, so GitHub moving the
 `latest` label cannot change CI behavior unannounced. Bump it by hand when you want a new image.
 
